@@ -1,0 +1,7 @@
+path: E:/Downloads/RDT-YOLO/dataset
+train: ../BDD100K/images/train
+val: ../BDD100K/images/val
+test: ../BDD100K/images/test
+
+nc: 4
+names: ['car', 'van', 'bus', 'others']

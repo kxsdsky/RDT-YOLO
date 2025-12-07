@@ -1,0 +1,7 @@
+path: E:/Downloads/RDT-YOLO/dataset
+train: ../DAWN/images/train
+val: ../DAWN/images/val
+test: ../DAWN/images/test
+
+nc: 4
+names: ['car', 'van', 'bus', 'others']

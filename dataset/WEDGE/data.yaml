@@ -1,0 +1,7 @@
+path: E:/Downloads/RDT-YOLO/dataset
+train: ../WEDGE/images/train
+val: ../WEDGE/images/val
+test: ../WEDGE/images/test
+
+nc: 4
+names: ['car', 'van', 'bus', 'others']
